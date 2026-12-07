@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Linux Health Monitor | Prometheus, Grafana & Node Exporter
 
 A practical Linux monitoring project built using Docker Compose, Python Flask, Prometheus, Node Exporter, and Grafana.
@@ -220,3 +221,52 @@ The project also demonstrated why monitoring infrastructure needs its own availa
 This project demonstrates a practical monitoring environment where application failures, resource utilization, and monitoring-agent availability can be observed through dashboards and alert notifications.
 
 It provides hands-on experience with infrastructure monitoring, troubleshooting, incident detection, and operational reliability.
+=======
+## Phase 3 — Docker Container Monitoring with cAdvisor
+
+### Overview
+
+Extended the Linux Health Monitor project to monitor individual Docker containers using cAdvisor, Prometheus, and Grafana.
+
+### Technologies Used
+
+- Docker and Docker Compose
+- cAdvisor
+- Prometheus
+- Grafana
+- Node Exporter
+- Python Flask
+
+### Implementation
+
+1. Deployed cAdvisor as an additional Docker Compose service.
+2. Configured Prometheus to scrape container metrics from cAdvisor.
+3. Built a Grafana dashboard displaying individual container CPU and memory consumption.
+4. Created a container high-memory alert with a five-minute pending period.
+5. Configured email notifications using Grafana.
+6. Successfully tested both Firing and Resolved email notifications.
+
+### Monitoring Capabilities
+
+- Individual Docker container CPU usage
+- Individual Docker container memory consumption
+- Historical resource utilization
+- Container resource threshold alerting
+- Email notifications for abnormal memory consumption
+
+### Validation
+
+Successfully monitored five containers: health-monitor, prometheus, grafana, node-exporter, and cadvisor.
+
+Verified an end-to-end monitoring workflow:
+
+**Docker Containers → cAdvisor → Prometheus → Grafana → Email Alerts**
+
+Both Firing and Resolved notification emails were received during testing.
+
+### Real-World Application
+
+This monitoring setup helps identify resource-intensive containers, investigate performance issues, and detect abnormal resource consumption before it affects application availability.
+
+The project demonstrates practical experience with container monitoring, infrastructure observability, PromQL, dashboard development, and automated alerting.
+>>>>>>> 43d2e6d (Complete Phase 3 Docker container monitoring with cAdvisor)

@@ -16,3 +16,12 @@ __pycache__/
 
 # Local files
 .DS_Store
+
+
+# Local Docker Compose backups
+compose.yaml.*-backup
+
+# Secrets
+.env
+.env.*
+!.env.example
