@@ -25,3 +25,4 @@ compose.yaml.*-backup
 .env
 .env.*
 !.env.example
+*.conflict-backup
