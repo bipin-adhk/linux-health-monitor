@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Linux Health Monitor | Prometheus, Grafana & Node Exporter
 
 A practical Linux monitoring project built using Docker Compose, Python Flask, Prometheus, Node Exporter, and Grafana.
@@ -221,7 +220,10 @@ The project also demonstrated why monitoring infrastructure needs its own availa
 This project demonstrates a practical monitoring environment where application failures, resource utilization, and monitoring-agent availability can be observed through dashboards and alert notifications.
 
 It provides hands-on experience with infrastructure monitoring, troubleshooting, incident detection, and operational reliability.
-=======
+
+
+---
+
 ## Phase 3 — Docker Container Monitoring with cAdvisor
 
 ### Overview
@@ -269,4 +271,3 @@ Both Firing and Resolved notification emails were received during testing.
 This monitoring setup helps identify resource-intensive containers, investigate performance issues, and detect abnormal resource consumption before it affects application availability.
 
 The project demonstrates practical experience with container monitoring, infrastructure observability, PromQL, dashboard development, and automated alerting.
->>>>>>> 43d2e6d (Complete Phase 3 Docker container monitoring with cAdvisor)

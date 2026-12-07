@@ -18,8 +18,8 @@ services:
     restart: unless-stopped
     depends_on:
       - health-monitor
-      
-grafana:
+
+  grafana:
     image: grafana/grafana:latest
     container_name: grafana
     ports:
@@ -38,11 +38,7 @@ grafana:
       GF_SMTP_FROM_NAME: "Linux Health Monitor"
       GF_SMTP_STARTTLS_POLICY: "MandatoryStartTLS"
 
-<<<<<<< HEAD
-node-exporter:
-=======
   node-exporter:
->>>>>>> 43d2e6d (Complete Phase 3 Docker container monitoring with cAdvisor)
     image: prom/node-exporter:latest
     container_name: node-exporter
     command:
@@ -54,8 +50,6 @@ node-exporter:
       - '/sys:/host/sys:ro'
       - '/:/host/root:ro,rslave'
     restart: unless-stopped
-<<<<<<< HEAD
-=======
 
   cadvisor:
     image: ghcr.io/google/cadvisor:0.56.2
@@ -72,7 +66,6 @@ node-exporter:
     privileged: true
     restart: unless-stopped
 
->>>>>>> 43d2e6d (Complete Phase 3 Docker container monitoring with cAdvisor)
 volumes:
   prometheus-data:
   grafana-data:
